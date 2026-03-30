@@ -1,0 +1,55 @@
+body, h1, h2, h3, p, ul, li {
+    margin: 0px;
+    padding: 5px 5px 0 5px;
+}
+
+code {
+    background-color: brown;
+    color: chartreuse;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.site-header {
+    background-color: aqua;
+    border-radius: 10px 10px 0 0;
+    padding: 12px 12px 0 12px;
+}
+
+.main {
+    padding: 12px 12px 12px 12px;
+    background-color: rgb(210, 220, 20);
+    border-radius: 0 0 10px 10px;
+    max-width: 800px;
+}
+
+.wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.site-links {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-link {
+background-color: rgb(20, 67, 220);
+color: white;
+text-decoration: none;
+display: inline-block;
+padding: 4px 12px;
+border-radius: 4px 4px 0 0;
+
+}
+
+.nav-link:hover {
+    background-color: rgb(25, 41, 41);
+}
+
+.current-page, .current-page:hover {
+        background-color: rgb(210, 220, 20);
+        color: cadetblue;
+        cursor: text;
+}
